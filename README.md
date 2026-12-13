@@ -10,8 +10,8 @@ The data cannot be shared here.
 
 | Survey | Access | Files used |
 |---|---|---|
-| NELS:88 | <https://nces.ed.gov/onlinecodebook> → select *NELS 88-92* → download as CSV | `nels_88_92_stmeg_v1_0.csv` |
-| ECLS-K:1998-99 | <https://nces.ed.gov/onlinecodebook> → select *ECLS-K 98-99* → download as CSV | `ECLSK_98_99_K8_CHILD_v1_0.csv` |
+| NELS:88 | <[https://nces.ed.gov/onlinecodebook](https://nces.ed.gov/datalab/onlinecodebook/session/codebook/5c1a4baf-9dd3-41f3-ae03-ae7363505069)> → download as CSV  → Download NELS 1988-92 v1.0 CSV Dataset| `nels_88_92_stmeg_v1_0.csv` |
+| ECLS-K:1998-99 | <[https://nces.ed.gov/onlinecodebook](https://nces.ed.gov/datalab/onlinecodebook/session/codebook/7dfcb720-53d9-4545-bd6e-b3518445e06e)> → download as CSV → Download ECLSK 1998-99 v1.0 CSV Dataset | `ECLSK_98_99_K8_CHILD_v1_0.csv` |
 | NEPS SC4 | data use agreement with LIfBi, <https://www.neps-data.de>; version &lt;16.0.0&gt;, doi:&lt;10.5157/NEPS:SC4:16.0.0&gt; | `SC4_NEPScomp_{Demography,Resources,Personality,Competency,LearningEnv}_1-0-0.dta` |
 | SOEP | data use agreement with the SOEP research data centre; SOEP-Core v41 EU edition, [doi:10.5684/soep.core.v41eu](https://doi.org/10.5684/soep.core.v41eu) | Stata files of `soepdata/` |
 
